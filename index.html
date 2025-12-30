@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal Finance Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="container">
+  <header>
+    <h1>Finance Dashboard</h1>
+    <p>Track your income, expenses, and balance efficiently</p>
+  </header>
+
+  <!-- Summary Cards -->
+  <div class="cards">
+    <div class="card balance-card">
+      <h3>Total Balance</h3>
+      <p id="balance" class="amount">$0</p>
+    </div>
+    <div class="card income-card">
+      <h3>Total Income</h3>
+      <p id="income" class="amount">$0</p>
+    </div>
+    <div class="card expense-card">
+      <h3>Total Expenses</h3>
+      <p id="expenses" class="amount">$0</p>
+    </div>
+  </div>
+
+  <!-- Input Forms -->
+  <div class="forms">
+    <div class="form-card">
+      <h3>Add Income</h3>
+      <input id="income-input" type="number" placeholder="Income Amount">
+      <input id="income-source" type="text" placeholder="Source (Optional)">
+      <button onclick="addIncome()">Add Income</button>
+    </div>
+
+    <div class="form-card">
+      <h3>Add Expense</h3>
+      <input id="expense-input" type="number" placeholder="Expense Amount">
+      <input id="expense-category" type="text" placeholder="Category (Optional)">
+      <button onclick="addExpense()">Add Expense</button>
+    </div>
+  </div>
+
+  <!-- Transaction Tables -->
+  <div class="tables">
+    <div class="table-card">
+      <h3>Income Transactions</h3>
+      <table>
+        <thead>
+          <tr><th>Amount</th><th>Source</th></tr>
+        </thead>
+        <tbody id="incomeList"></tbody>
+      </table>
+    </div>
+
+    <div class="table-card">
+      <h3>Expense Transactions</h3>
+      <table>
+        <thead>
+          <tr><th>Amount</th><th>Category</th></tr>
+        </thead>
+        <tbody id="expenseList"></tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
